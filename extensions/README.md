@@ -29,7 +29,8 @@ Extensions to the core STAC specification provide additional fields that can be 
 the data. Most tend to be about describing a particular domain or type of data, but some imply
 functionality.
 
-Extensions include a [JSON Schema](https://json-schema.org/) describing the structure, a natural language description of the fields, and thorough examples.
+Extensions include a [JSON Schema](https://json-schema.org/) describing the structure,
+a natural language description of the fields, and thorough examples.
 
 Anybody can create an extension for their data, and data providers often work together to share
 fields between them to create a shared community extension. See the section below on [Extending STAC](#extending-stac)
@@ -80,7 +81,8 @@ Below you can find a few practical examples:
   Asset should contain the extension identifier.
 - If a Collection [summary](../collection-spec/collection-spec.md#summaries) contains Item fields that implement an extension, then
   the `stac_extensions` array of that Collection should list the extension identifier. For example, if a Collection `summaries` field
-  contains a summary of `eo:cloud_cover`, then that Collection should have the 'Identifier' (i.e. the EO extension JSON Schema URL) in the `stac_extensions` array.
+  contains a summary of `eo:cloud_cover`, then that Collection should have the 'Identifier' (i.e. the EO extension JSON Schema URL)
+  in the `stac_extensions` array.
 - If an object implements an extension that results in fields from a separate extension to be referenced, then the latter extension
   identifier should be included in the `stac_extensions` array for that object. For example, if a Collection implements the
   [Datacube](https://github.com/stac-extensions/datacube) extension, and in the `cube:variables` field there is a Variable Object
@@ -102,7 +104,8 @@ everyone can be aware of all extensions at any time and a high level of interope
 > - **Core**: An extension that the STAC Project Steering Committee (PSC) considers critical for the STAC ecosystem,
 >   e.g. because it is recommended in the [STAC Best Practices](https://github.com/radiantearth/stac-best-practices).
 >   Core extensions are governed by the STAC PSC and are always hosted in the [stac-extensions GitHub organization](https://github.com/stac-extensions).
-> - **Community**: An extension that is maintained by the STAC community. This is the default for all extensions. Community extensions may be hosted in the stac-extensions Github organization, or they can be hosted elsewhere.
+> - **Community**: An extension that is maintained by the STAC community. This is the default for all extensions.
+>   Community extensions may be hosted in the stac-extensions Github organization, or they can be hosted elsewhere.
 > - **Unmaintained**: An extension that has no active owner anymore. It can still be used, but issues and pull requests may not be addressed.
 
 The STAC PSC decides which extensions are classified as Core.
