@@ -8,7 +8,7 @@
   - [license](#license)
   - [providers](#providers)
     - [Provider Object](#provider-object)
-  - [extents](#extents)
+  - [extent](#extent)
     - [Extent Object](#extent-object)
     - [Spatial Extent Object](#spatial-extent-object)
     - [Temporal Extent Object](#temporal-extent-object)
@@ -129,7 +129,7 @@ May also include information about the final storage provider hosting the data.
 - *host*: The host is the actual provider offering the data on their storage.
   There should be no more than one host, specified as last element of the list.
 
-### extents
+### extent
 
 #### Extent Object
 
